@@ -16,8 +16,8 @@ using Microsoft.Win32;
 [assembly: AssemblyCopyright("Copyright © 2026")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
-[assembly: AssemblyVersion("1.6.0.0")]
-[assembly: AssemblyFileVersion("1.6.0.0")]
+[assembly: AssemblyVersion("1.7.0.0")]
+[assembly: AssemblyFileVersion("1.7.0.0")]
 
 class HotCornersApp
 {
@@ -65,7 +65,7 @@ class HotCornersApp
         trayMenu.MenuItems.Add("Salir de Hot Corners", OnExit);
 
         trayIcon = new NotifyIcon();
-        trayIcon.Text = "Hot Corners v1.6";
+        trayIcon.Text = "Hot Corners v1.7";
         trayIcon.ContextMenu = trayMenu;
 
         try
